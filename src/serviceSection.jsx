@@ -6,8 +6,7 @@ const services = [
   { icon: <FaCode size={30} />, title: "Web Development", desc: "Full-Stack Web Development — From concept to deployment." },
   { icon: <FaRocket size={30} />, title: "API Development", desc: "Secure, scalable, and fast REST APIs." },
   { icon: <FaDatabase size={30} />, title: "Database Solutions", desc: "MongoDB, MySQL, advanced schema design." },
-  { icon: <FaRobot size={30} />, title: "AI Integration", desc: "Smart, AI-driven features in applications." },
-  { icon: <FaShieldAlt size={30} />, title: "Performance Optimization", desc: "Speed, security, and SEO tuning." },
+  
 ];
 
 export default function ServicesSection({ sectionClass, fadeUp }) {
